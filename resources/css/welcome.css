@@ -1,0 +1,31 @@
+/* Impor Tailwind CSS */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Tailwind Config */
+@layer base {
+  html {
+    font-family: 'Quicksand', sans-serif;
+  }
+}
+
+@layer components {
+  .bubbly-font {
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    letter-spacing: 1px;
+  }
+  .nav-item {
+    transition: color 0.3s ease;
+  }
+}
+
+@layer utilities {
+  .bg-sky-blue { background-color: #87CEEB; }
+  .text-sky-blue { color: #87CEEB; }
+  .bg-bright-yellow { background-color: #FFD700; }
+  .bg-bright-orange { background-color: #FFA500; }
+  .rounded-extra-rounded { border-radius: 2rem; }
+  .shadow-soft { box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); }
+}
